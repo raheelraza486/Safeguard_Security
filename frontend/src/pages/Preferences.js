@@ -69,11 +69,11 @@ const Preferences = () => {
       id: 2,
       question: "What are your reasons for investing? (Select more than one if applicable)",
       options: [
-        "To generate passive income",
+        "To build long-term income goals",
         "For future large expenses (house, car, etc.)",
         "For retirement",
-        "To try new things",
-        "To learn and have fun"
+        "To explore financial markets",
+        "To learn about markets"
       ],
       category: "investment_motivation",
       multiple: true
@@ -120,7 +120,7 @@ const Preferences = () => {
         "Investing without having enough information",
         "Not knowing who to trust when friends and media say different things",
         "Fear of losing money",
-        "I don't get stressed, I stay calm while investing"
+        "I generally remain calm during market volatility"
       ],
       category: "stress_response"
     },
@@ -129,8 +129,8 @@ const Preferences = () => {
       question: "How do you usually make investment decisions?",
       options: [
         "I do detailed research before investing",
-        "I follow expert opinions or social media",
-        "I go with my gut instincts",
+        "I follow market commentary or social signals",
+        "I rely on personal judgement",
         "I ask friends or community groups",
         "I haven't developed a method yet / haven't invested before"
       ],
@@ -140,16 +140,16 @@ const Preferences = () => {
       id: 8,
       question: "You see a headline: 'Bitcoin could drop 40% in two weeks'. What is your reaction?",
       options: [
-        "I would sell immediately",
+        "I would consider reducing exposure immediately",
         "I'd panic but wouldn't know what to do",
         "I would check the source and decide accordingly",
-        "I wouldn't be affected by this kind of news"
+        "I would stay calm and asses the information objectively"
       ],
       category: "emotional_reaction"
     },
     {
       id: 11,
-      question: "I often follow my instincts",
+      question: "I often rely on personal judgement",
       options: [
         "Strongly disagree",
         "Disagree",
@@ -434,12 +434,12 @@ const Preferences = () => {
       )}
       <div className="text-center mb-12 max-w-2xl">
         <h1 className="text-4xl md:text-5xl font-bold mb-4 bg-clip-text text-primary">
-          Investment Profile Assessment
+          Risk Profile Assessment
         </h1>
         <p className="text-muted-foreground text-base md:text-lg mb-8 leading-relaxed">
           {isEditing 
-            ? "Review and update your investment preferences to get personalized recommendations"
-            : "Help us understand your investment style to provide personalized recommendations"
+            ? "Review and update your investment preferences to get personalized insights"
+            : "Help us understand your risk profile to personalize insights."
           }
         </p>
         {awarenessReady && awarenessLevel && (
